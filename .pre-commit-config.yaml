@@ -12,5 +12,5 @@ repos:
     - id: aoc-tiles
       args:
         - --auto-add-tiles-to-git=amend
-        - --year-pattern=2026
+        - --year-pattern=2025
         - --what-to-show-on-right-side=checkmark
