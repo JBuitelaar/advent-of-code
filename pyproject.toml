@@ -2,7 +2,7 @@
 name = "advent-of-code"
 version = "1.0"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13,<3.14"
 dependencies = [
     "advent-of-code-data>=2.0.4",
     "ipykernel>=6.29.5",
@@ -11,6 +11,13 @@ dependencies = [
     "python-dotenv>=1.0.1",
     "scipy>=1.14.1",
     "sympy>=1.13.3",
+]
+
+[project.optional-dependencies]
+analysis = [
+    "requests>=2.32.3",
+    "pandas>=2.2.3",
+    "matplotlib>=3.10.0",
 ]
 
 [tool.ruff.lint.per-file-ignores]
@@ -23,6 +30,12 @@ dependencies = [
 [tool.ruff.format]
 # For example, to avoid fixing "too-many-black-lines"
 exclude=["template.py"]
+
+[dependency-groups]
+dev = [
+    "aoc-tiles>=0.6.4",
+    "pre-commit>=4.5.0",
+]
 
 [tool.ruff]
 exclude=["2018","2019","2021","2022","2023"]
